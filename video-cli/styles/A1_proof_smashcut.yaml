@@ -1,0 +1,33 @@
+id: A1
+name: Proof-in-1.2s Utility Smashcut
+category: lifehack
+target_seconds: [18, 32]
+hook_seconds: [1.2, 2.0]
+beat_seconds: [2, 4]
+silence_cut:
+  enabled: true
+  threshold_sec: 0.15
+  margin_sec: 0.05
+speed:
+  enabled: false
+captions:
+  mode: kinetic
+  max_lines: 2
+  font_size: 58
+  emphasize_words: 2
+overlays:
+  proof_number: true
+  wrong_right: false
+sfx:
+  whoosh_on_cuts: true
+music:
+  enabled: true
+  duck_db: 12
+color:
+  lut: null
+variants:
+  hooks: 3
+  ctas: 2
+export:
+  resolution: "1080x1920"
+  fps: 30

@@ -1,0 +1,23 @@
+id: A3
+name: Silent-Watcher Blueprint
+category: lifehack
+target_seconds: [25, 45]
+beat_seconds: [3, 5]
+silence_cut:
+  enabled: false
+captions:
+  mode: text_cards
+  cards: 7
+  font_size: 62
+  max_lines: 3
+overlays:
+  safe_zone: true
+music:
+  enabled: true
+  duck_db: 14
+variants:
+  hooks: 2
+  ctas: 1
+export:
+  resolution: "1080x1920"
+  fps: 30

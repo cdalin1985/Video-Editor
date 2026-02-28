@@ -1,0 +1,27 @@
+id: A2
+name: Mythbreaker X/Check
+category: lifehack
+target_seconds: [20, 40]
+beat_seconds: [3, 6]
+silence_cut:
+  enabled: true
+  threshold_sec: 0.20
+  margin_sec: 0.05
+captions:
+  mode: minimal_bold
+  max_lines: 2
+  font_size: 54
+overlays:
+  wrong_right: true
+  wrong_tint: 0.20
+  right_tint: 0.12
+sfx:
+  whoosh_on_flip: true
+music:
+  enabled: false
+variants:
+  hooks: 2
+  ctas: 2
+export:
+  resolution: "1080x1920"
+  fps: 30

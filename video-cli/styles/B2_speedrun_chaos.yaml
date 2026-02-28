@@ -1,0 +1,27 @@
+id: B2
+name: Speedrun Chaos Template
+category: spoof
+target_seconds: [10, 20]
+beat_seconds: [1, 2]
+silence_cut:
+  enabled: true
+  threshold_sec: 0.12
+  margin_sec: 0.03
+speed:
+  enabled: true
+  factor: 1.25
+captions:
+  mode: chaotic
+  max_lines: 2
+  font_size: 60
+sfx:
+  pop_on_beats: true
+music:
+  enabled: true
+  duck_db: 10
+variants:
+  hooks: 2
+  ctas: 1
+export:
+  resolution: "1080x1920"
+  fps: 30

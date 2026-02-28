@@ -1,0 +1,21 @@
+id: B3
+name: Comment Section Theater
+category: spoof
+target_seconds: [25, 45]
+beat_seconds: [2, 5]
+silence_cut:
+  enabled: true
+  threshold_sec: 0.22
+  margin_sec: 0.05
+captions:
+  mode: persona
+  max_lines: 2
+  font_size: 54
+overlays:
+  persona_crop: true
+variants:
+  hooks: 2
+  ctas: 2
+export:
+  resolution: "1080x1920"
+  fps: 30

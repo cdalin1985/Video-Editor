@@ -1,0 +1,25 @@
+id: B1
+name: Deadpan Overcommit Cinema
+category: spoof
+target_seconds: [12, 25]
+beat_seconds: [3, 6]
+silence_cut:
+  enabled: true
+  threshold_sec: 0.35
+  margin_sec: 0.08
+captions:
+  mode: minimal_bold
+  max_lines: 2
+  font_size: 56
+sfx:
+  bass_hit_hook: true
+music:
+  enabled: false
+color:
+  lut: null
+variants:
+  hooks: 2
+  endings: 3
+export:
+  resolution: "1080x1920"
+  fps: 30
